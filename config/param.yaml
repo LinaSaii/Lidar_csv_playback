@@ -1,0 +1,9 @@
+lidar_csv_publisher:
+  ros__parameters:
+    csv_folder: "/home/farness/Bureau/New_Datasets/new/Lidar/535"
+    topic_name: "/frames"
+    frame_id: "lidar"
+
+lidar_subscriber:
+  ros__parameters:
+    topic_name: "/frames"  

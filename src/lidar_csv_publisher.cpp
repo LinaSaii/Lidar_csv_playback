@@ -19,7 +19,7 @@ public:
     LidarCsvPublisher()
         : Node("lidar_csv_publisher"), frame_index_(0), playback_complete_(false)
     {
-        this->declare_parameter<std::string>("csv_folder", "/home/farness/Bureau/New_Datasets/dataset/Lidar/partzwei");
+        this->declare_parameter<std::string>("csv_folder", "/home/farness/Bureau/New_Datasets/new/Lidar/535");
         this->declare_parameter<std::string>("topic_name", "/frames");
         this->declare_parameter<std::string>("frame_id", "lidar");
 

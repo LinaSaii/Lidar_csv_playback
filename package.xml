@@ -3,7 +3,7 @@
   <name>lidar_csv_playback</name>
   <version>0.1.0</version>
   <description>.</description>
-  <maintainer email="you@example.com">Your Name</maintainer>
+  <maintainer email="farness@farness.com">Your Name</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
