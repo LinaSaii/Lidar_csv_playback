@@ -21,6 +21,7 @@ This repository focuses on a simple, dependable CSV-based format and a small, fa
 - [Important Setup Note](#important-setup-note)
 - [Data Preprocessing Tool](#data-preprocessing-tool)
 - [About the CSV format](#about-the-csv-format)
+- [Foxglove Studio Layout](#foxglove-studio-layout)
 - [Troubleshooting](#troubleshooting)
 
 ## Installation & Setup
@@ -149,6 +150,14 @@ Default/expected columns (order matters by default; configurable):
 - y: Y coordinate (meters)
 - z: Z coordinate (meters)
 - intensity (optional): Reflectivity or intensity value
+- 
+## Foxglove Studio Layout
+
+A pre-configured Foxglove Studio layout is included in this repository to help visualize the LiDAR data. You can find the layout file at:
+
+- **File location**: `foxglove/devided_layout.json`
+- **Purpose**: Pre-configured visualization layout for Foxglove Studio
+- **Usage**: Import this layout into Foxglove Studio to quickly set up LiDAR point cloud visualization
 
 ### Prerequisites
 - ROS2 Humble 
