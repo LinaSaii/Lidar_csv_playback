@@ -1,0 +1,768 @@
+{
+
+  "configById": {
+
+    "3D!8ojat0": {
+
+      "cameraState": {
+
+        "perspective": true,
+
+        "distance": 22.160664819944436,
+
+        "phi": 79.57792207792254,
+
+        "thetaOffset": 90.65746753246782,
+
+        "targetOffset": [
+
+          14.737710093813694,
+
+          -0.43117498774522056,
+
+          1.03210665121293e-17
+
+        ],
+
+        "target": [
+
+          0,
+
+          0,
+
+          0
+
+        ],
+
+        "targetOrientation": [
+
+          0,
+
+          0,
+
+          0,
+
+          1
+
+        ],
+
+        "fovy": 45,
+
+        "near": 0.5,
+
+        "far": 5000
+
+      },
+
+      "followMode": "follow-pose",
+
+      "scene": {},
+
+      "transforms": {},
+
+      "topics": {
+
+        "/output/stitched_cloud": {
+
+          "visible": false,
+
+          "colorField": "z",
+
+          "colorMode": "colormap",
+
+          "colorMap": "turbo"
+
+        },
+
+        "/lidar/voyant/point_cloud": {
+
+          "visible": true,
+
+          "colorField": "z",
+
+          "colorMode": "colormap",
+
+          "colorMap": "turbo"
+
+        }
+
+      },
+
+      "layers": {
+
+        "grid": {
+
+          "visible": false,
+
+          "drawBehind": false,
+
+          "frameLocked": true,
+
+          "label": "Grid",
+
+          "instanceId": "029cf0d5-b48f-4e66-9c7b-0a3bc259686d",
+
+          "layerId": "foxglove.Grid",
+
+          "size": 10,
+
+          "divisions": 10,
+
+          "lineWidth": 1,
+
+          "color": "#248eff",
+
+          "position": [
+
+            0,
+
+            0,
+
+            0
+
+          ],
+
+          "rotation": [
+
+            0,
+
+            0,
+
+            0
+
+          ]
+
+        }
+
+      },
+
+      "publish": {
+
+        "type": "point",
+
+        "poseTopic": "/move_base_simple/goal",
+
+        "pointTopic": "/clicked_point",
+
+        "poseEstimateTopic": "/initialpose",
+
+        "poseEstimateXDeviation": 0.5,
+
+        "poseEstimateYDeviation": 0.5,
+
+        "poseEstimateThetaDeviation": 0.26179939
+
+      },
+
+      "imageMode": {},
+
+      "followTf": "voyant_sensor"
+
+    },
+
+    "Image!1g0po28": {
+
+      "cameraState": {
+
+        "distance": 20,
+
+        "perspective": true,
+
+        "phi": 60,
+
+        "target": [
+
+          0,
+
+          0,
+
+          0
+
+        ],
+
+        "targetOffset": [
+
+          0,
+
+          0,
+
+          0
+
+        ],
+
+        "targetOrientation": [
+
+          0,
+
+          0,
+
+          0,
+
+          1
+
+        ],
+
+        "thetaOffset": 45,
+
+        "fovy": 45,
+
+        "near": 0.5,
+
+        "far": 5000
+
+      },
+
+      "followMode": "follow-pose",
+
+      "scene": {},
+
+      "transforms": {},
+
+      "topics": {},
+
+      "layers": {},
+
+      "publish": {
+
+        "type": "point",
+
+        "poseTopic": "/move_base_simple/goal",
+
+        "pointTopic": "/clicked_point",
+
+        "poseEstimateTopic": "/initialpose",
+
+        "poseEstimateXDeviation": 0.5,
+
+        "poseEstimateYDeviation": 0.5,
+
+        "poseEstimateThetaDeviation": 0.26179939
+
+      },
+
+      "imageMode": {
+
+        "imageTopic": "/camera/camera/rgb/image_raw/compressed"
+
+      }
+
+    },
+
+    "3D!23bz4zi": {
+
+      "cameraState": {
+
+        "perspective": true,
+
+        "distance": 21.052631578946787,
+
+        "phi": 73.70001705611604,
+
+        "thetaOffset": 94.32669281937648,
+
+        "targetOffset": [
+
+          11.382618291843679,
+
+          -0.9902348675971127,
+
+          7.115738439065474e-19
+
+        ],
+
+        "target": [
+
+          0,
+
+          0,
+
+          0
+
+        ],
+
+        "targetOrientation": [
+
+          0,
+
+          0,
+
+          0,
+
+          1
+
+        ],
+
+        "fovy": 45,
+
+        "near": 0.5,
+
+        "far": 5000
+
+      },
+
+      "followMode": "follow-pose",
+
+      "scene": {},
+
+      "transforms": {},
+
+      "topics": {
+
+        "/lidar/voyant/point_cloud": {
+
+          "visible": false,
+
+          "colorField": "z",
+
+          "colorMode": "colormap",
+
+          "colorMap": "turbo"
+
+        },
+
+        "/output/stitched_cloud": {
+
+          "visible": true,
+
+          "colorField": "z",
+
+          "colorMode": "colormap",
+
+          "colorMap": "turbo",
+
+          "pointSize": 2
+
+        }
+
+      },
+
+      "layers": {
+
+        "grid": {
+
+          "visible": false,
+
+          "drawBehind": false,
+
+          "frameLocked": true,
+
+          "label": "Grid",
+
+          "instanceId": "029cf0d5-b48f-4e66-9c7b-0a3bc259686d",
+
+          "layerId": "foxglove.Grid",
+
+          "size": 10,
+
+          "divisions": 10,
+
+          "lineWidth": 1,
+
+          "color": "#248eff",
+
+          "position": [
+
+            0,
+
+            0,
+
+            0
+
+          ],
+
+          "rotation": [
+
+            0,
+
+            0,
+
+            0
+
+          ]
+
+        }
+
+      },
+
+      "publish": {
+
+        "type": "point",
+
+        "poseTopic": "/move_base_simple/goal",
+
+        "pointTopic": "/clicked_point",
+
+        "poseEstimateTopic": "/initialpose",
+
+        "poseEstimateXDeviation": 0.5,
+
+        "poseEstimateYDeviation": 0.5,
+
+        "poseEstimateThetaDeviation": 0.26179939
+
+      },
+
+      "imageMode": {},
+
+      "followTf": "sensor"
+
+    },
+
+    "Plot!3iw8gny": {
+
+      "paths": [
+
+        {
+
+          "timestampMethod": "receiveTime",
+
+          "value": "/output/angular_velocity.vector.x",
+
+          "enabled": true,
+
+          "color": "#e34f9c",
+
+          "label": "Angular velocity x"
+
+        }
+
+      ],
+
+      "minYValue": -10,
+
+      "maxYValue": 10,
+
+      "showXAxisLabels": true,
+
+      "showYAxisLabels": true,
+
+      "showLegend": true,
+
+      "legendDisplay": "floating",
+
+      "showPlotValuesInLegend": false,
+
+      "isSynced": true,
+
+      "xAxisVal": "timestamp",
+
+      "sidebarDimension": 240,
+
+      "timeWindowMode": "sliding"
+
+    },
+
+    "Plot!j81746": {
+
+      "paths": [
+
+        {
+
+          "timestampMethod": "receiveTime",
+
+          "value": "/output/angular_velocity.vector.y",
+
+          "enabled": true,
+
+          "color": "#ff00de",
+
+          "label": "Angular velocity y"
+
+        }
+
+      ],
+
+      "minYValue": -10,
+
+      "maxYValue": 10,
+
+      "showXAxisLabels": true,
+
+      "showYAxisLabels": true,
+
+      "showLegend": true,
+
+      "legendDisplay": "floating",
+
+      "showPlotValuesInLegend": false,
+
+      "isSynced": true,
+
+      "xAxisVal": "timestamp",
+
+      "sidebarDimension": 240,
+
+      "timeWindowMode": "sliding"
+
+    },
+
+    "Plot!cfgjeh": {
+
+      "paths": [
+
+        {
+
+          "timestampMethod": "receiveTime",
+
+          "value": "/output/angular_velocity.vector.z",
+
+          "enabled": true,
+
+          "color": "#4e98e2"
+
+        }
+
+      ],
+
+      "minYValue": -10,
+
+      "maxYValue": 10,
+
+      "showXAxisLabels": true,
+
+      "showYAxisLabels": true,
+
+      "showLegend": true,
+
+      "legendDisplay": "floating",
+
+      "showPlotValuesInLegend": false,
+
+      "isSynced": true,
+
+      "xAxisVal": "timestamp",
+
+      "sidebarDimension": 240,
+
+      "timeWindowMode": "sliding"
+
+    },
+
+    "Plot!4bna52g": {
+
+      "paths": [
+
+        {
+
+          "timestampMethod": "receiveTime",
+
+          "value": "/output/linear_acceleration.vector.x",
+
+          "enabled": true,
+
+          "color": "#930da1",
+
+          "label": "linear acceleration x"
+
+        }
+
+      ],
+
+      "minYValue": -10,
+
+      "maxYValue": 10,
+
+      "showXAxisLabels": true,
+
+      "showYAxisLabels": true,
+
+      "showLegend": true,
+
+      "legendDisplay": "floating",
+
+      "showPlotValuesInLegend": false,
+
+      "isSynced": true,
+
+      "xAxisVal": "timestamp",
+
+      "sidebarDimension": 240,
+
+      "timeWindowMode": "sliding"
+
+    },
+
+    "Plot!2mge9ya": {
+
+      "paths": [
+
+        {
+
+          "timestampMethod": "receiveTime",
+
+          "value": "/output/linear_acceleration.vector.y",
+
+          "enabled": true,
+
+          "color": "#3dae05",
+
+          "label": "linear acceleration y"
+
+        }
+
+      ],
+
+      "minYValue": -10,
+
+      "maxYValue": 10,
+
+      "showXAxisLabels": true,
+
+      "showYAxisLabels": true,
+
+      "showLegend": true,
+
+      "legendDisplay": "floating",
+
+      "showPlotValuesInLegend": false,
+
+      "isSynced": true,
+
+      "xAxisVal": "timestamp",
+
+      "sidebarDimension": 240,
+
+      "timeWindowMode": "sliding"
+
+    },
+
+    "Plot!24b0w3h": {
+
+      "paths": [
+
+        {
+
+          "timestampMethod": "receiveTime",
+
+          "value": "/output/linear_acceleration.vector.z",
+
+          "enabled": true,
+
+          "color": "#0006f2",
+
+          "label": "linear acceleration z"
+
+        }
+
+      ],
+
+      "minYValue": -10,
+
+      "maxYValue": 10,
+
+      "showXAxisLabels": true,
+
+      "showYAxisLabels": true,
+
+      "showLegend": true,
+
+      "legendDisplay": "floating",
+
+      "showPlotValuesInLegend": false,
+
+      "isSynced": true,
+
+      "xAxisVal": "timestamp",
+
+      "sidebarDimension": 240,
+
+      "timeWindowMode": "sliding"
+
+    }
+
+  },
+
+  "globalVariables": {},
+
+  "userNodes": {},
+
+  "playbackConfig": {
+
+    "speed": 1
+
+  },
+
+  "drawerConfig": {
+
+    "tracks": []
+
+  },
+
+  "layout": {
+
+    "direction": "row",
+
+    "first": {
+
+      "first": "3D!8ojat0",
+
+      "second": "Image!1g0po28",
+
+      "direction": "column"
+
+    },
+
+    "second": {
+
+      "first": {
+
+        "first": "3D!23bz4zi",
+
+        "second": {
+
+          "first": "Plot!3iw8gny",
+
+          "second": {
+
+            "first": "Plot!j81746",
+
+            "second": "Plot!cfgjeh",
+
+            "direction": "column"
+
+          },
+
+          "direction": "column",
+
+          "splitPercentage": 31.628943626791685
+
+        },
+
+        "direction": "row",
+
+        "splitPercentage": 66.31313131313131
+
+      },
+
+      "second": {
+
+        "first": "Plot!4bna52g",
+
+        "second": {
+
+          "first": "Plot!2mge9ya",
+
+          "second": "Plot!24b0w3h",
+
+          "direction": "row"
+
+        },
+
+        "direction": "row",
+
+        "splitPercentage": 32.474747474747474
+
+      },
+
+      "direction": "column",
+
+      "splitPercentage": 71.03301384451545
+
+    },
+
+    "splitPercentage": 34.109816971713805
+
+  }
+
+}
+ 
